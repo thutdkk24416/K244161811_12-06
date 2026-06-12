@@ -1,0 +1,30 @@
+#tblcontrol {
+    margin-bottom: 15px;
+}
+
+#tblcontrol td {
+    padding: 4px 8px;
+}
+
+#tblcontrol button {
+    width: 110px;
+    background-color: rgb(115, 115, 248);
+    color: white;
+    border: 1px solid black;
+    padding: 5px;
+    cursor: pointer;
+}
+
+#tblcontrol button:hover {
+    background-color: rgb(80, 80, 220);
+}
+
+#webnode {
+    border: 1px solid black;
+    padding: 10px;
+    width: 400px;
+}
+
+#weblist li {
+    padding: 2px 0;
+}
