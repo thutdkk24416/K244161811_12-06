@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="css/maincss.css">
+    <script src="js/mainjs.js"></script>
+    <script src="js/dataset.js"></script>
+</head>
+<body>
+    <form name = "myform">
+        <h1>Member Registration</h1>
+        <hr/>
+        <table>
+            <tr>
+                <td>Name (*)</td>
+                <td><input type="text" id="name"></td>
+            </tr>
+            <tr>
+                <td>Birthday (*)</td>
+                <td>
+                    Day: <select name="birth_date" id="birth_date"></select>
+                    Month: <select name="birth_month" id="birth_month"></select>
+                    Year: <select name="birth_year" id="birth_year"></select>
+                </td>
+            </tr>
+            <tr>
+                <td>Gender (*)</td>
+                <td>
+                    <label><input type="radio" name="sex" id="man">Man</label>
+                    <label><input type="radio" name="sex" id="woman">Woman</label>
+                </td>
+            </tr>
+            <tr>
+                <td>Email (*)</td>
+                <td><input type="text" name="email" id="email"></td>
+            </tr>
+        </table>
+        <p id="favourite">Your Favourite:
+            <br/>
+            <label><input type="checkbox" name="fav" id="shopping">Shopping</label>
+            <br/>
+            <label><input type="checkbox" name="fav" id="tour">Tourism</label>
+            <br/>
+            <label><input type="checkbox" name="fav" id="chat">Chat</label>
+            <br/>
+            <label><input type="checkbox" name="fav" id="read">Read a book</label>
+            <br/>
+            <label><input type="checkbox" name="fav" id="music">Listening to music</label>
+        </p>
+        <p id="color">Your favourite color:
+            <br/>
+            <span style="background-color: blue;"><label><input type="radio" name="color" id="blue">Blue </label></span>
+            <br/>
+            <span style="background-color: red;"><label><input type="radio" name="color" id="red">Red </label></span>
+            <br/>
+            <span style="background-color: yellow;"><label><input type="radio" name="color" id="yellow">Yellow </label></span>
+            <br/>
+            <span style="background-color: green;"><label><input type="radio" name="color" id="green">Green </label></span>
+            <br/> 
+            <span style="background-color: violet;"><label><input type="radio" name="color" id="violet">Violet </label></span>
+        </p>
+            <div><button type="button" name="signup" id="signup" onclick = "create()">Sign Up</button> <button type="reset" onclick ="clear()">Reset</button></div>
+        <br/>
+        <table id="tblregistered">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Gender</th>
+                    <th>Birthday</th>
+                    <th>Hobbies</th>
+                    <th>Colors</th>
+                </tr>
+            </thead>
+            <tbody id="body">
+
+            </tbody>
+        </table>
+    </form>
+    <script>
+        create_birthday_control()
+        body = document.getElementById("body")
+        load_data(registrations, body)
+    </script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+table#tblregistered th 
+{
+	border-collapse: collapse;
+    background-color: rgb(115, 115, 248);
+    border: 1px solid black;
+    color: white;
+}
+
+table#tblregistered td
+{
+    border: 1px solid black;
+}
